@@ -1,7 +1,7 @@
 id: regionstockholm.Testmall.AGJ
 canonical: https://pub.regionstockholm.se/fhir/implementationguide/Test-ny-mallAGJ
 name: RegionStockholmFHIRIGTest-ny-mall-AGJ
-title: "Region Stockholm FHIR Implementation Guide Template"
+title: "Region Stockholm FHIR Implementation Guide Template AGJ"
 description: "Testmall AGJ Region Stockholm FHIR Implementation Guides."
 status: draft
 version: 0.1.0
