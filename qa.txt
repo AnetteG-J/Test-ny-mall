@@ -2,8 +2,8 @@ RegionStockholmFHIRIGTest-ny-mall-AGJ : Validation Results
 =========================================
 
 err = 5, warn = 2, info = 5, broken links = 3
-IG Publisher Version: 3.0.4 Out of date - current version is null
-Generated Thu Dec 17 08:55:57 UTC 2026. FHIR version 4.0.1 for regionstockholm.Testmall.AGJ#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/Test-ny-mallAGJ)
+IG Publisher Version: 3.0.4 Out of date - current version is 3.0.11
+Generated Thu Dec 17 09:02:15 UTC 2026. FHIR version 4.0.1 for regionstockholm.Testmall.AGJ#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/Test-ny-mallAGJ)
  Build Errors : 4 / 0 / 0
  /home/runner/work/Test-ny-mall/Test-ny-mall/fsh-generated/resources/ImplementationGuide-regionstockholm.Testmall.AGJ : 4 / 2 / 3
  /home/runner/work/Test-ny-mall/Test-ny-mall/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1

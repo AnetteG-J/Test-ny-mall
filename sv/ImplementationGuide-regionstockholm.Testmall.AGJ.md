@@ -1,4 +1,4 @@
-# Resource Region Stockholm FHIR Implementation Guide Template
+# Resource Region Stockholm FHIR Implementation Guide Template AGJ
 
 
 
@@ -12,9 +12,9 @@
   "url" : "https://pub.regionstockholm.se/fhir/implementationguide/Test-ny-mallAGJ/ImplementationGuide/regionstockholm.Testmall.AGJ",
   "version" : "0.1.0",
   "name" : "RegionStockholmFHIRIGTest-ny-mall-AGJ",
-  "title" : "Region Stockholm FHIR Implementation Guide Template",
+  "title" : "Region Stockholm FHIR Implementation Guide Template AGJ",
   "status" : "draft",
-  "date" : "2026-12-17T08:55:29+00:00",
+  "date" : "2026-12-17T09:01:47+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",

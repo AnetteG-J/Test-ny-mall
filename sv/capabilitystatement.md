@@ -1,4 +1,4 @@
-# CapabilityStatement - Region Stockholm FHIR Implementation Guide Template v0.1.0
+# CapabilityStatement - Region Stockholm FHIR Implementation Guide Template AGJ v0.1.0
 
 ## CapabilityStatement
 
