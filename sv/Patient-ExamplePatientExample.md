@@ -17,7 +17,7 @@ Alex Example (official) Unknown, Födelsedatum: 1980-01-01 ( https://example.org
   "resourceType" : "Patient",
   "id" : "ExamplePatientExample",
   "meta" : {
-    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient"]
+    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/Test-ny-mallAGJ/StructureDefinition/ExamplePatient"]
   },
   "identifier" : [{
     "system" : "https://example.org/identifier/patient-id",

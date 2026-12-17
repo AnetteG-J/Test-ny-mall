@@ -1,7 +1,7 @@
 {
   "version" : "0.1.0",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261217082018",
-  "name" : "regionstockholm.example.template",
+  "date" : "20261217085529",
+  "name" : "regionstockholm.Testmall.AGJ",
   "jurisdiction" : "urn:iso:std:iso:3166#SE"
 }

@@ -1,23 +1,23 @@
-# regionstockholm.example.template#0.1.0: Region Stockholm FHIR Implementation Guide Template(sv)
+# regionstockholm.Testmall.AGJ#0.1.0: Region Stockholm FHIR Implementation Guide Template(sv)
 
 ## Pages
 
 * [Hem](index.md)
-* [Nedladdningar](downloads.md)
-* [Förväntade svar](expected-responses.md)
-* [Mappning till profiler](mappings.md)
-* [Informationsunderlag](information-basis.md)
-* [Om](about.md)
-* [Användningsfall](use-cases.md)
-* [Felhantering](error-handling.md)
-* [Versionshistorik](version-history.md)
-* [Inledning](introduction.md)
-* [Roller och ansvar](roles-and-responsibilities.md)
-* [CapabilityStatement](capabilitystatement.md)
 * [REST-interaktioner och sökparametrar](rest-interactions.md)
-* [Testning och validering](testing.md)
 * [Säkerhet och behörighet](security.md)
+* [Informationsunderlag](information-basis.md)
+* [Användningsfall](use-cases.md)
+* [Testning och validering](testing.md)
 * [Sammanfattning av artefakter](artifacts.md)
+* [Förväntade svar](expected-responses.md)
+* [Roller och ansvar](roles-and-responsibilities.md)
+* [Felhantering](error-handling.md)
+* [Mappning till profiler](mappings.md)
+* [CapabilityStatement](capabilitystatement.md)
+* [Inledning](introduction.md)
+* [Versionshistorik](version-history.md)
+* [Om](about.md)
+* [Nedladdningar](downloads.md)
 
 ## Resources
 
@@ -27,7 +27,7 @@
 
 ### ImplementationGuides
 
-* [Region Stockholm FHIR Implementation Guide Template](ImplementationGuide-regionstockholm.example.template.md)
+* [Region Stockholm FHIR Implementation Guide Template](ImplementationGuide-regionstockholm.Testmall.AGJ.md)
 
 ### Examples
 
