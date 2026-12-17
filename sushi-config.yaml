@@ -1,8 +1,8 @@
-id: regionstockholm.example.template
-canonical: https://pub.regionstockholm.se/fhir/implementationguide/template
-name: RegionStockholmFHIRIGTemplate
+id: regionstockholm.Testmall.AGJ
+canonical: https://pub.regionstockholm.se/fhir/implementationguide/Test-ny-mallAGJ
+name: RegionStockholmFHIRIGTest-ny-mall-AGJ
 title: "Region Stockholm FHIR Implementation Guide Template"
-description: "Template for Region Stockholm FHIR Implementation Guides."
+description: "Testmall AGJ Region Stockholm FHIR Implementation Guides."
 status: draft
 version: 0.1.0
 fhirVersion: 4.0.1
